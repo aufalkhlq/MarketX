@@ -1,4 +1,4 @@
-# On-Chain Data Dashboard
+# MarketX Data Dashboard
 
 A fullstack web application for displaying real-time data from cryptocurrency, forex, and Indonesian stock markets with portfolio tracking and watchlist features.
 
