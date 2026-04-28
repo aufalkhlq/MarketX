@@ -1,0 +1,222 @@
+/* ─── Add Card ─── */
+.wl-add-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-hover);
+  border-radius: var(--radius-lg);
+  padding: 1.6rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-card), var(--accent-glow);
+  animation: fadeUp 0.25s ease-out;
+}
+
+.wl-add-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: var(--text-muted);
+  margin-bottom: 1.2rem;
+}
+
+.wl-add-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto;
+  gap: 1rem;
+  align-items: end;
+}
+
+.wl-add-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* ─── Filter Row ─── */
+.wl-filter-row {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.wl-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: capitalize;
+}
+
+.wl-filter-btn:hover {
+  color: var(--text-secondary);
+  border-color: var(--border-hover);
+  background: var(--bg-card-hover);
+}
+
+.wl-filter-active {
+  background: var(--accent-dim);
+  color: var(--accent-bright);
+  border-color: rgba(99,102,241,0.4);
+}
+
+.wl-count {
+  background: rgba(255,255,255,0.08);
+  border-radius: 10px;
+  padding: 0.05rem 0.4rem;
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+}
+
+/* ─── Group ─── */
+.wl-group { margin-bottom: 2rem; }
+
+.wl-group-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.wl-group-count {
+  background: rgba(255,255,255,0.06);
+  border-radius: 10px;
+  padding: 0.1rem 0.45rem;
+  font-size: 0.68rem;
+  font-family: var(--font-mono);
+  margin-left: 0.2rem;
+}
+
+/* ─── Watchlist List ─── */
+.wl-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* ─── Watchlist Card ─── */
+.wl-card {
+  display: flex;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 0.9rem 1rem;
+  transition: border-color 0.2s ease, transform 0.2s ease, opacity 0.25s ease;
+  gap: 1rem;
+}
+
+.wl-card:hover {
+  border-color: var(--border-hover);
+  transform: translateX(3px);
+}
+
+.wl-card-removing {
+  opacity: 0.4;
+  transform: translateX(20px);
+  pointer-events: none;
+}
+
+.wl-card-main {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  flex: 1;
+  min-width: 0;
+}
+
+.wl-type-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  background: var(--accent-dim);
+  border: 1px solid var(--border-hover);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-bright);
+  flex-shrink: 0;
+}
+
+.wl-card-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.wl-symbol {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.wl-name {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-top: 1px;
+}
+
+.wl-card-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.3rem;
+  flex-shrink: 0;
+}
+
+.wl-added {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+/* ─── Remove Button ─── */
+.wl-remove-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.wl-remove-btn svg { width: 14px; height: 14px; }
+
+.wl-remove-btn:hover {
+  background: var(--red-dim);
+  border-color: rgba(239,68,68,0.3);
+  color: var(--red);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+  .wl-add-form { grid-template-columns: 1fr 1fr; }
+  .wl-add-actions { grid-column: 1 / -1; }
+}
+
+@media (max-width: 480px) {
+  .wl-add-form { grid-template-columns: 1fr; }
+  .wl-card-meta { display: none; }
+}

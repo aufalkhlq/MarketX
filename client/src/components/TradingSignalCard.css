@@ -1,0 +1,180 @@
+/* ─── Trading Signal Card ─── */
+.signal-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.signal-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; width: 4px; height: 100%;
+}
+
+.signal-card.signal-long::before { background: var(--green); }
+.signal-card.signal-short::before { background: var(--red); }
+.signal-card.signal-wait::before { background: var(--text-muted); }
+
+.signal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.signal-title-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.signal-subtitle {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.signal-status {
+  font-size: 1.3rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.signal-long .signal-status { color: var(--green); }
+.signal-short .signal-status { color: var(--red); }
+.signal-wait .signal-status { color: var(--text-primary); }
+
+.signal-rr {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--accent-bright);
+}
+
+.signal-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .signal-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Confluence Checklist */
+.signal-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.signal-checklist-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.cl-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.cl-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 0.65rem;
+  font-weight: bold;
+}
+
+.cl-icon.pass { background: rgba(16, 185, 129, 0.2); color: var(--green); }
+.cl-icon.fail { background: rgba(239, 68, 68, 0.2); color: var(--red); }
+.cl-icon.neutral { background: rgba(255, 255, 255, 0.1); color: var(--text-muted); }
+
+/* Execution Levels */
+.signal-levels {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.level-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.05);
+}
+
+.level-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.lvl-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.lvl-price {
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.lvl-target { color: var(--green); }
+.lvl-entry { color: var(--text-primary); }
+.lvl-stop { color: var(--red); }
+
+.signal-wait-msg {
+  padding: 1rem 1.5rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  background: rgba(255,255,255,0.02);
+  border-radius: var(--radius-md);
+}
+
+.signal-wait-msg svg {
+  flex-shrink: 0;
+  opacity: 0.5;
+  width: 20px;
+  height: 20px;
+}
+
+.signal-wait-msg p {
+  margin: 0;
+  text-align: left;
+  line-height: 1.4;
+}

@@ -1,0 +1,147 @@
+/* ─── Whale History Page ─── */
+.wh-page {
+  animation: fade-in 0.3s ease-out;
+  padding-bottom: 2rem;
+}
+
+.wh-back-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.wh-back-btn:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.wh-header {
+  margin-bottom: 1.5rem;
+}
+
+.wh-title h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.75rem;
+  color: var(--text-primary);
+}
+
+.wh-title p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.wh-table-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.wh-table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.wh-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.wh-table th,
+.wh-table td {
+  padding: 1rem 1.5rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.wh-table th {
+  background: rgba(0,0,0,0.2);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.wh-table tbody tr {
+  transition: background 0.15s;
+}
+
+.wh-table tbody tr:hover {
+  background: rgba(255,255,255,0.02);
+}
+
+.wh-right {
+  text-align: right !important;
+}
+
+.wh-time {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.wh-hash-link {
+  font-family: var(--font-mono);
+  color: #f97316;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.wh-hash-link:hover {
+  text-decoration: underline;
+}
+
+.wh-amt {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: #10b981;
+}
+
+.wh-usd {
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+}
+
+.wh-loading, .wh-empty {
+  padding: 3rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+/* ── Pagination ── */
+.wh-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: rgba(0,0,0,0.1);
+  border-top: 1px solid var(--border);
+}
+
+.wh-page-btn {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.wh-page-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+}
+.wh-page-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.wh-page-info {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}

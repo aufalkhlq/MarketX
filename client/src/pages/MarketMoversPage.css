@@ -1,0 +1,191 @@
+/* ─── Market Movers Page ─── */
+.movers-page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.movers-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin: 0 0 0.25rem 0;
+  background: linear-gradient(135deg, var(--text-primary), var(--accent-bright));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.movers-subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.movers-refresh-btn {
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.movers-refresh-btn:hover:not(:disabled) {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+.movers-refresh-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Summary row */
+.movers-summary-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.summary-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.2rem;
+}
+
+.summary-card.up { border-left: 3px solid var(--green); }
+.summary-card.down { border-left: 3px solid var(--red); }
+.summary-card.neutral { border-left: 3px solid var(--accent-bright); }
+
+.summary-card-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+}
+
+.summary-card-value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+
+/* Tabs */
+.movers-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.movers-tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.movers-tab:hover { border-color: var(--accent-bright); color: var(--text-primary); }
+.movers-tab.active { background: var(--accent); color: white; border-color: var(--accent); }
+
+.tab-count {
+  background: rgba(255,255,255,0.2);
+  padding: 1px 6px;
+  border-radius: 10px;
+  font-size: 0.72rem;
+}
+
+.movers-tab.active .tab-count { background: rgba(255,255,255,0.3); }
+
+/* Table */
+.movers-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.movers-table th {
+  text-align: left;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.movers-table th:nth-child(1) { width: 5%; }
+.movers-table th:nth-child(2) { width: 25%; }
+.movers-table th:nth-child(3) { width: 15%; }
+.movers-table th:nth-child(4) { width: 15%; }
+.movers-table th:nth-child(5) { width: 15%; }
+.movers-table th:nth-child(6) { width: 12%; }
+.movers-table th:nth-child(7) { width: 13%; }
+
+.mover-row {
+  transition: background 0.15s;
+}
+.mover-row:hover { background: var(--bg-hover); }
+.mover-row td { padding: 0.8rem 1rem; border-bottom: 1px solid rgba(255,255,255,0.04); }
+
+.rank-cell { color: var(--text-muted); font-size: 0.8rem; }
+
+.sector-badge {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.price-cell {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.volume-cell, .mcap-cell {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.movers-error {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid var(--red);
+  color: var(--red);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.movers-tip {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  padding: 0.75rem 1rem;
+}
+
+@media (max-width: 768px) {
+  .movers-summary-row { grid-template-columns: repeat(2, 1fr); }
+  .movers-table th:nth-child(3),
+  .movers-table td:nth-child(3),
+  .movers-table th:nth-child(7),
+  .movers-table td:nth-child(7) { display: none; }
+}

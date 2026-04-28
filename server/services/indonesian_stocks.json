@@ -1,0 +1,4787 @@
+{
+  "AALI": {
+    "name": "Astra Agro Lestari Tbk.",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "ABBA": {
+    "name": "Mahaka Media Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ABDA": {
+    "name": "Asuransi Bina Dana Arta Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ABMM": {
+    "name": "ABM Investama Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ACES": {
+    "name": "Aspirasi Hidup Indonesia Tbk.",
+    "sector": "Retail",
+    "board": "Utama"
+  },
+  "ACST": {
+    "name": "Acset Indonusa Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ADES": {
+    "name": "Akasha Wira International Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ADHI": {
+    "name": "Adhi Karya (Persero) Tbk.",
+    "sector": "Construction",
+    "board": "Utama"
+  },
+  "AISA": {
+    "name": "FKS Food Sejahtera Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "AKKU": {
+    "name": "Anugerah Kagum Karya Utama Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "AKPI": {
+    "name": "Argha Karya Prima Industry Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AKRA": {
+    "name": "AKR Corporindo Tbk.",
+    "sector": "Energy",
+    "board": "Utama"
+  },
+  "AKSI": {
+    "name": "Mineral Sumberdaya Mandiri Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ALDO": {
+    "name": "Alkindo Naratama Tbk.",
+    "sector": "Basic Materials",
+    "board": "Pengembangan"
+  },
+  "ALKA": {
+    "name": "Alakasa Industrindo Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ALMI": {
+    "name": "Alumindo Light Metal Industry ",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ALTO": {
+    "name": "Tri Banyan Tirta Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "AMAG": {
+    "name": "Asuransi Multi Artha Guna Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AMFG": {
+    "name": "Asahimas Flat Glass Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AMIN": {
+    "name": "Ateliers Mecaniques D Indonesi",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AMRT": {
+    "name": "Sumber Alfaria Trijaya Tbk.",
+    "sector": "Retail",
+    "board": "Utama"
+  },
+  "ANJT": {
+    "name": "Austindo Nusantara Jaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ANTM": {
+    "name": "Aneka Tambang Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "APEX": {
+    "name": "Apexindo Pratama Duta Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "APIC": {
+    "name": "Pacific Strategic Financial Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "APII": {
+    "name": "Arita Prima Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "APLI": {
+    "name": "Asiaplast Industries Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "APLN": {
+    "name": "Agung Podomoro Land Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ARGO": {
+    "name": "Argo Pantes Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ARII": {
+    "name": "Atlas Resources Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ARNA": {
+    "name": "Arwana Citramulia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ARTA": {
+    "name": "Arthavest Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ARTI": {
+    "name": "Ratu Prabu Energi Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ARTO": {
+    "name": "Bank Jago Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "ASBI": {
+    "name": "Asuransi Bintang Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ASDM": {
+    "name": "Asuransi Dayin Mitra Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ASGR": {
+    "name": "Astra Graphia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ASII": {
+    "name": "Astra International Tbk.",
+    "sector": "Automotive",
+    "board": "Utama"
+  },
+  "ASJT": {
+    "name": "Asuransi Jasa Tania Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ASMI": {
+    "name": "Asuransi Maximus Graha Persada",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ASRI": {
+    "name": "Alam Sutera Realty Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ASRM": {
+    "name": "Asuransi Ramayana Tbk.",
+    "sector": "Finance",
+    "board": "Pengembangan"
+  },
+  "ASSA": {
+    "name": "Adi Sarana Armada Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ATIC": {
+    "name": "Anabatic Technologies Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AUTO": {
+    "name": "Astra Otoparts Tbk.",
+    "sector": "Automotive",
+    "board": "Utama"
+  },
+  "BABP": {
+    "name": "Bank MNC Internasional Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BACA": {
+    "name": "Bank Capital Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BAJA": {
+    "name": "Saranacentral Bajatama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BALI": {
+    "name": "Bali Towerindo Sentra Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BAPA": {
+    "name": "Bekasi Asri Pemula Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BATA": {
+    "name": "Sepatu Bata Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BAYU": {
+    "name": "Bayu Buana Tbk",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BBCA": {
+    "name": "Bank Central Asia Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "BBHI": {
+    "name": "Allo Bank Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BBKP": {
+    "name": "Bank KB Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BBLD": {
+    "name": "Buana Finance Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BBMD": {
+    "name": "Bank Mestika Dharma Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BBNI": {
+    "name": "Bank Negara Indonesia (Persero",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "BBRI": {
+    "name": "Bank Rakyat Indonesia (Persero",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "BBRM": {
+    "name": "Pelayaran Nasional Bina Buana ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BBTN": {
+    "name": "Bank Tabungan Negara (Persero)",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BBYB": {
+    "name": "Bank Neo Commerce Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BCAP": {
+    "name": "MNC Kapital Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BCIC": {
+    "name": "Bank JTrust Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BCIP": {
+    "name": "Bumi Citra Permai Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BDMN": {
+    "name": "Bank Danamon Indonesia Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "BEKS": {
+    "name": "Bank Pembangunan Daerah Banten",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BEST": {
+    "name": "Bekasi Fajar Industrial Estate",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BFIN": {
+    "name": "BFI Finance  Indonesia Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "BGTG": {
+    "name": "Bank Ganesha Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BHIT": {
+    "name": "MNC Asia Holding Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BIKA": {
+    "name": "Binakarya Jaya Abadi Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BIMA": {
+    "name": "Primarindo Asia Infrastructure",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BINA": {
+    "name": "Bank Ina Perdana Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BIPI": {
+    "name": "Astrindo Nusantara Infrastrukt",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BIPP": {
+    "name": "Bhuwanatala Indah Permai Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BIRD": {
+    "name": "Blue Bird Tbk.",
+    "sector": "Transportation",
+    "board": "Utama"
+  },
+  "BISI": {
+    "name": "BISI International Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BJBR": {
+    "name": "Bank Pembangunan Daerah Jawa B",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "BJTM": {
+    "name": "Bank Pembangunan Daerah Jawa T",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "BKDP": {
+    "name": "Bukit Darmo Property Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BKSL": {
+    "name": "Sentul City Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BKSW": {
+    "name": "Bank QNB Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BLTA": {
+    "name": "Berlian Laju Tanker Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BLTZ": {
+    "name": "Graha Layar Prima Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BMAS": {
+    "name": "Bank Maspion Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BMRI": {
+    "name": "Bank Mandiri (Persero) Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "BMSR": {
+    "name": "Bintang Mitra Semestaraya Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BMTR": {
+    "name": "Global Mediacom Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BNBA": {
+    "name": "Bank Bumi Arta Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BNBR": {
+    "name": "Bakrie & Brothers Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BNGA": {
+    "name": "Bank CIMB Niaga Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "BNII": {
+    "name": "Bank Maybank Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BNLI": {
+    "name": "Bank Permata Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BOLT": {
+    "name": "Garuda Metalindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BPFI": {
+    "name": "Woori Finance Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BPII": {
+    "name": "Batavia Prosperindo Internasio",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BRAM": {
+    "name": "Indo Kordsa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BRMS": {
+    "name": "Bumi Resources Minerals Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BRNA": {
+    "name": "Berlina Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BRPT": {
+    "name": "Barito Pacific Tbk.",
+    "sector": "Chemicals",
+    "board": "Utama"
+  },
+  "BSDE": {
+    "name": "Bumi Serpong Damai Tbk.",
+    "sector": "Property",
+    "board": "Utama"
+  },
+  "BSIM": {
+    "name": "Bank Sinarmas Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BSSR": {
+    "name": "Baramulti Suksessarana Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BSWD": {
+    "name": "Bank Of India Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BTEK": {
+    "name": "Bumi Teknokultura Unggul Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BTEL": {
+    "name": "Bakrie Telecom Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BTON": {
+    "name": "Betonjaya Manunggal Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BTPN": {
+    "name": "Bank SMBC Indonesia Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "BUDI": {
+    "name": "Budi Starch & Sweetener Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BUKK": {
+    "name": "Bukaka Teknik Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BULL": {
+    "name": "Buana Lintas Lautan Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BUMI": {
+    "name": "Bumi Resources Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BUVA": {
+    "name": "Bukit Uluwatu Villa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BVIC": {
+    "name": "Bank Victoria International Tb",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BWPT": {
+    "name": "Eagle High Plantations Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BYAN": {
+    "name": "Bayan Resources Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "CANI": {
+    "name": "Capitol Nusantara Indonesia Tb",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "CASS": {
+    "name": "Cahaya Aero Services Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "CEKA": {
+    "name": "Wilmar Cahaya Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CENT": {
+    "name": "Centratama Telekomunikasi Indo",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CFIN": {
+    "name": "Clipan Finance Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "CINT": {
+    "name": "Chitose Internasional Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CITA": {
+    "name": "Cita Mineral Investindo Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "CLPI": {
+    "name": "Colorpak Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CMNP": {
+    "name": "Citra Marga Nusaphala Persada ",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "CMPP": {
+    "name": "AirAsia Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "CNKO": {
+    "name": "Exploitasi Energi Indonesia Tb",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "CNTX": {
+    "name": "Century Textile Industry Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "COWL": {
+    "name": "Cowell Development Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "CPIN": {
+    "name": "Charoen Pokphand Indonesia Tbk",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "CPRO": {
+    "name": "Central Proteina Prima Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CSAP": {
+    "name": "Catur Sentosa Adiprana Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CTBN": {
+    "name": "Citra Tubindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CTRA": {
+    "name": "Ciputra Development Tbk.",
+    "sector": "Property",
+    "board": "Utama"
+  },
+  "CTTH": {
+    "name": "Citatah Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DART": {
+    "name": "Duta Anggada Realty Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DEFI": {
+    "name": "Danasupra Erapacific Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DEWA": {
+    "name": "Darma Henwa Tbk",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "DGIK": {
+    "name": "Nusa Konstruksi Enjiniring Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DILD": {
+    "name": "Intiland Development Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "DKFT": {
+    "name": "Central Omega Resources Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DLTA": {
+    "name": "Delta Djakarta Tbk.",
+    "sector": "Food & Beverage",
+    "board": "Utama"
+  },
+  "DMAS": {
+    "name": "Puradelta Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "DNAR": {
+    "name": "Bank Oke Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DNET": {
+    "name": "Indoritel Makmur Internasional",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "DOID": {
+    "name": "BUMA Internasional Grup Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "DPNS": {
+    "name": "Duta Pertiwi Nusantara Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DSFI": {
+    "name": "Dharma Samudera Fishing Indust",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DSNG": {
+    "name": "Dharma Satya Nusantara Tbk.",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "DSSA": {
+    "name": "Dian Swastatika Sentosa Tbk",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "DUTI": {
+    "name": "Duta Pertiwi Tbk",
+    "sector": "Property",
+    "board": "Pengembangan"
+  },
+  "DVLA": {
+    "name": "Darya-Varia Laboratoria Tbk.",
+    "sector": "Healthcare",
+    "board": "Pengembangan"
+  },
+  "DYAN": {
+    "name": "Dyandra Media International Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ECII": {
+    "name": "Electronic City Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "EKAD": {
+    "name": "Ekadharma International Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ELSA": {
+    "name": "Elnusa Tbk.",
+    "sector": "Energy",
+    "board": "Utama"
+  },
+  "ELTY": {
+    "name": "Bakrieland Development Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "EMDE": {
+    "name": "Megapolitan Developments Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "EMTK": {
+    "name": "Elang Mahkota Teknologi Tbk.",
+    "sector": "Technology",
+    "board": "Utama"
+  },
+  "ENRG": {
+    "name": "Energi Mega Persada Tbk.",
+    "sector": "Energy",
+    "board": "Utama"
+  },
+  "EPMT": {
+    "name": "Enseval Putera Megatrading Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ERAA": {
+    "name": "Erajaya Swasembada Tbk.",
+    "sector": "Retail",
+    "board": "Utama"
+  },
+  "ERTX": {
+    "name": "Eratex Djaja Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ESSA": {
+    "name": "ESSA Industries Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ESTI": {
+    "name": "Ever Shine Tex Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ETWA": {
+    "name": "Eterindo Wahanatama Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "EXCL": {
+    "name": "XLSMART Telecom Sejahtera Tbk.",
+    "sector": "Telecommunications",
+    "board": "Utama"
+  },
+  "FAST": {
+    "name": "Fast Food Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "FASW": {
+    "name": "Fajar Surya Wisesa Tbk.",
+    "sector": "Basic Materials",
+    "board": "Pemantauan Khusus"
+  },
+  "FISH": {
+    "name": "FKS Multi Agro Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "FMII": {
+    "name": "Fortune Mate Indonesia Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "FORU": {
+    "name": "Fortune Indonesia Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "FPNI": {
+    "name": "Lotte Chemical Titan Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GAMA": {
+    "name": "Aksara Global Development Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "GDST": {
+    "name": "Gunawan Dianjaya Steel Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GDYR": {
+    "name": "Goodyear Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GEMA": {
+    "name": "Gema Grahasarana Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GEMS": {
+    "name": "Golden Energy Mines Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "GGRM": {
+    "name": "Gudang Garam Tbk.",
+    "sector": "Consumer Goods",
+    "board": "Utama"
+  },
+  "GIAA": {
+    "name": "Garuda Indonesia (Persero) Tbk",
+    "sector": "Transportation",
+    "board": "Pengembangan"
+  },
+  "GJTL": {
+    "name": "Gajah Tunggal Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "GLOB": {
+    "name": "Globe Kita Terang Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "GMTD": {
+    "name": "Gowa Makassar Tourism Developm",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GOLD": {
+    "name": "Visi Telekomunikasi Infrastruk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GOLL": {
+    "name": "Golden Plantation Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "GPRA": {
+    "name": "Perdana Gapuraprima Tbk.",
+    "sector": "Property",
+    "board": "Pengembangan"
+  },
+  "GSMF": {
+    "name": "Equity Development Investment ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GTBO": {
+    "name": "Garda Tujuh Buana Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GWSA": {
+    "name": "Greenwood Sejahtera Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "GZCO": {
+    "name": "Gozco Plantations Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HADE": {
+    "name": "Himalaya Energi Perkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "HDFA": {
+    "name": "Radana Bhaskara Finance Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HERO": {
+    "name": "DFI Retail Nusantara Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HEXA": {
+    "name": "Hexindo Adiperkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "HITS": {
+    "name": "Humpuss Intermoda Transportasi",
+    "sector": "Transportation",
+    "board": "Pemantauan Khusus"
+  },
+  "HMSP": {
+    "name": "H.M. Sampoerna Tbk.",
+    "sector": "Consumer Goods",
+    "board": "Utama"
+  },
+  "HOME": {
+    "name": "Hotel Mandarine Regency Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "HOTL": {
+    "name": "Saraswati Griya Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "HRUM": {
+    "name": "Harum Energy Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "IATA": {
+    "name": "MNC Energy Investments Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IBFN": {
+    "name": "Intan Baru Prana Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "IBST": {
+    "name": "Inti Bangun Sejahtera Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ICBP": {
+    "name": "Indofood CBP Sukses Makmur Tbk",
+    "sector": "Food & Beverage",
+    "board": "Utama"
+  },
+  "ICON": {
+    "name": "Island Concepts Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IGAR": {
+    "name": "Champion Pacific Indonesia Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IIKP": {
+    "name": "Inti Agri Resources Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "IKAI": {
+    "name": "Intikeramik Alamasri Industri ",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "IKBI": {
+    "name": "Sumi Indo Kabel Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IMAS": {
+    "name": "Indomobil Sukses Internasional",
+    "sector": "Automotive",
+    "board": "Utama"
+  },
+  "IMJS": {
+    "name": "Indomobil Multi Jasa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IMPC": {
+    "name": "Impack Pratama Industri Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "INAF": {
+    "name": "Indofarma Tbk.",
+    "sector": "Healthcare",
+    "board": "Pemantauan Khusus"
+  },
+  "INAI": {
+    "name": "Indal Aluminium Industry Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "INCI": {
+    "name": "Intanwijaya Internasional Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "INCO": {
+    "name": "Vale Indonesia Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "INDF": {
+    "name": "Indofood Sukses Makmur Tbk.",
+    "sector": "Food & Beverage",
+    "board": "Utama"
+  },
+  "INDR": {
+    "name": "Indo-Rama Synthetics Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "INDS": {
+    "name": "Indospring Tbk.",
+    "sector": "Automotive",
+    "board": "Pengembangan"
+  },
+  "INDX": {
+    "name": "Tanah Laut Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "INDY": {
+    "name": "Indika Energy Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "INKP": {
+    "name": "Indah Kiat Pulp & Paper Tbk.",
+    "sector": "Basic Materials",
+    "board": "Utama"
+  },
+  "INPC": {
+    "name": "Bank Artha Graha Internasional",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "INPP": {
+    "name": "Indonesian Paradise Property T",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "INRU": {
+    "name": "Toba Pulp Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "INTA": {
+    "name": "Intraco Penta Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "INTD": {
+    "name": "Inter Delta Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "INTP": {
+    "name": "Indocement Tunggal Prakarsa Tb",
+    "sector": "Construction",
+    "board": "Utama"
+  },
+  "IPOL": {
+    "name": "Indopoly Swakarsa Industry Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ISAT": {
+    "name": "Indosat Tbk.",
+    "sector": "Telecommunications",
+    "board": "Utama"
+  },
+  "ISSP": {
+    "name": "Steel Pipe Industry of Indones",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ITMA": {
+    "name": "Sumber Energi Andalan Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ITMG": {
+    "name": "Indo Tambangraya Megah Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "JAWA": {
+    "name": "Jaya Agra Wattie Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "JECC": {
+    "name": "Jembo Cable Company Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "JIHD": {
+    "name": "Jakarta International Hotels &",
+    "sector": "Property",
+    "board": "Pengembangan"
+  },
+  "JKON": {
+    "name": "Jaya Konstruksi Manggala Prata",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "JPFA": {
+    "name": "Japfa Comfeed Indonesia Tbk.",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "JRPT": {
+    "name": "Jaya Real Property Tbk.",
+    "sector": "Property",
+    "board": "Utama"
+  },
+  "JSMR": {
+    "name": "Jasa Marga (Persero) Tbk.",
+    "sector": "Infrastructure",
+    "board": "Utama"
+  },
+  "JSPT": {
+    "name": "Jakarta Setiabudi Internasiona",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "JTPE": {
+    "name": "Jasuindo Tiga Perkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "KAEF": {
+    "name": "Kimia Farma Tbk.",
+    "sector": "Healthcare",
+    "board": "Pengembangan"
+  },
+  "KARW": {
+    "name": "Meratus Jasa Prima Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "KBLI": {
+    "name": "KMI Wire & Cable Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "KBLM": {
+    "name": "Kabelindo Murni Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KBLV": {
+    "name": "First Media Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KBRI": {
+    "name": "Kertas Basuki Rachmat Indonesi",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "KDSI": {
+    "name": "Kedawung Setia Industrial Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KIAS": {
+    "name": "Keramika Indonesia Assosiasi T",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "KICI": {
+    "name": "Kedaung Indah Can Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KIJA": {
+    "name": "Kawasan Industri Jababeka Tbk.",
+    "sector": "Property",
+    "board": "Utama"
+  },
+  "KKGI": {
+    "name": "Resource Alam Indonesia Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "KLBF": {
+    "name": "Kalbe Farma Tbk.",
+    "sector": "Healthcare",
+    "board": "Utama"
+  },
+  "KOBX": {
+    "name": "Kobexindo Tractors Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KOIN": {
+    "name": "Kokoh Inti Arebama Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "KONI": {
+    "name": "Perdana Bangun Pusaka Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KOPI": {
+    "name": "Mitra Energi Persada Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KPIG": {
+    "name": "MNC Tourism Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "KRAS": {
+    "name": "Krakatau Steel (Persero) Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KREN": {
+    "name": "Quantum Clovera Investama Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "LAPD": {
+    "name": "Leyand International Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LCGP": {
+    "name": "Eureka Prima Jakarta Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "LEAD": {
+    "name": "Logindo Samudramakmur Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LINK": {
+    "name": "Link Net Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LION": {
+    "name": "Lion Metal Works Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LMAS": {
+    "name": "Limas Indonesia Makmur Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "LMPI": {
+    "name": "Langgeng Makmur Industri Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LMSH": {
+    "name": "Lionmesh Prima Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "LPCK": {
+    "name": "Lippo Cikarang Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LPGI": {
+    "name": "Lippo General Insurance Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LPIN": {
+    "name": "Multi Prima Sejahtera Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LPKR": {
+    "name": "Lippo Karawaci Tbk.",
+    "sector": "Property",
+    "board": "Utama"
+  },
+  "LPLI": {
+    "name": "Star Pacific Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LPPF": {
+    "name": "Matahari Department Store Tbk.",
+    "sector": "Retail",
+    "board": "Utama"
+  },
+  "LPPS": {
+    "name": "Lenox Pasifik Investama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LRNA": {
+    "name": "Eka Sari Lorena Transport Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LSIP": {
+    "name": "PP London Sumatra Indonesia Tb",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "LTLS": {
+    "name": "Lautan Luas Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MAGP": {
+    "name": "Multi Agro Gemilang Plantation",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MAIN": {
+    "name": "Malindo Feedmill Tbk.",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "MAPI": {
+    "name": "Mitra Adiperkasa Tbk.",
+    "sector": "Retail",
+    "board": "Utama"
+  },
+  "MAYA": {
+    "name": "Bank Mayapada Internasional Tb",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MBAP": {
+    "name": "Mitrabara Adiperdana Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MBSS": {
+    "name": "Mitrabahtera Segara Sejati Tbk",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MBTO": {
+    "name": "Martina Berto Tbk.",
+    "sector": "Consumer Goods",
+    "board": "Pengembangan"
+  },
+  "MCOR": {
+    "name": "Bank China Construction Bank I",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MDIA": {
+    "name": "Intermedia Capital Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MDKA": {
+    "name": "Merdeka Copper Gold Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "MDLN": {
+    "name": "Modernland Realty Tbk.",
+    "sector": "Property",
+    "board": "Pengembangan"
+  },
+  "MDRN": {
+    "name": "Modern Internasional Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MEDC": {
+    "name": "Medco Energi Internasional Tbk",
+    "sector": "Energy",
+    "board": "Utama"
+  },
+  "MEGA": {
+    "name": "Bank Mega Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "MERK": {
+    "name": "Merck Tbk.",
+    "sector": "Healthcare",
+    "board": "Pengembangan"
+  },
+  "META": {
+    "name": "Nusantara Infrastructure Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MFMI": {
+    "name": "Multifiling Mitra Indonesia Tb",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MGNA": {
+    "name": "Magna Investama Mandiri Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MICE": {
+    "name": "Multi Indocitra Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MIDI": {
+    "name": "Midi Utama Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MIKA": {
+    "name": "Mitra Keluarga Karyasehat Tbk.",
+    "sector": "Healthcare",
+    "board": "Utama"
+  },
+  "MIRA": {
+    "name": "Mitra International Resources ",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MITI": {
+    "name": "Mitra Investindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MKPI": {
+    "name": "Metropolitan Kentjana Tbk.",
+    "sector": "Property",
+    "board": "Pengembangan"
+  },
+  "MLBI": {
+    "name": "Multi Bintang Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MLIA": {
+    "name": "Mulia Industrindo Tbk",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MLPL": {
+    "name": "Multipolar Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MLPT": {
+    "name": "Multipolar Technology Tbk.",
+    "sector": "Technology",
+    "board": "Pengembangan"
+  },
+  "MMLP": {
+    "name": "Mega Manunggal Property Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MNCN": {
+    "name": "Media Nusantara Citra Tbk.",
+    "sector": "Media",
+    "board": "Utama"
+  },
+  "MPMX": {
+    "name": "Mitra Pinasthika Mustika Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MPPA": {
+    "name": "Matahari Putra Prima Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MRAT": {
+    "name": "Mustika Ratu Tbk.",
+    "sector": "Consumer Goods",
+    "board": "Pengembangan"
+  },
+  "MREI": {
+    "name": "Maskapai Reasuransi Indonesia ",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "MSKY": {
+    "name": "MNC Sky Vision Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MTDL": {
+    "name": "Metrodata Electronics Tbk.",
+    "sector": "Technology",
+    "board": "Utama"
+  },
+  "MTFN": {
+    "name": "Capitalinc Investment Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MTLA": {
+    "name": "Metropolitan Land Tbk.",
+    "sector": "Property",
+    "board": "Utama"
+  },
+  "MTSM": {
+    "name": "Metro Realty Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MYOH": {
+    "name": "Samindo Resources Tbk.",
+    "sector": "Mining",
+    "board": "Pengembangan"
+  },
+  "MYOR": {
+    "name": "Mayora Indah Tbk.",
+    "sector": "Consumer Goods",
+    "board": "Utama"
+  },
+  "MYTX": {
+    "name": "Asia Pacific Investama Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "NELY": {
+    "name": "Pelayaran Nelly Dwi Putri Tbk.",
+    "sector": "Transportation",
+    "board": "Pengembangan"
+  },
+  "NIKL": {
+    "name": "Pelat Timah Nusantara Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NIRO": {
+    "name": "City Retail Developments Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NISP": {
+    "name": "Bank OCBC NISP Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "NOBU": {
+    "name": "Bank Nationalnobu Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NRCA": {
+    "name": "Nusa Raya Cipta Tbk.",
+    "sector": "Construction",
+    "board": "Pengembangan"
+  },
+  "OCAP": {
+    "name": "Onix Capital Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "OKAS": {
+    "name": "Ancora Indonesia Resources Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "OMRE": {
+    "name": "Indonesia Prima Property Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "PADI": {
+    "name": "Minna Padi Investama Sekuritas",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PALM": {
+    "name": "Provident Investasi Bersama Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PANR": {
+    "name": "Panorama Sentrawisata Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "PANS": {
+    "name": "Panin Sekuritas Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "PBRX": {
+    "name": "Pan Brothers Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "PDES": {
+    "name": "Destinasi Tirta Nusantara Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PEGE": {
+    "name": "Panca Global Kapital Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PGAS": {
+    "name": "Perusahaan Gas Negara (Persero",
+    "sector": "Energy",
+    "board": "Utama"
+  },
+  "PGLI": {
+    "name": "Pembangunan Graha Lestari Inda",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PICO": {
+    "name": "Pelangi Indah Canindo Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PJAA": {
+    "name": "Pembangunan Jaya Ancol Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PKPK": {
+    "name": "Paragon Karya Perkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PLAS": {
+    "name": "Polaris Investama Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "PLIN": {
+    "name": "Plaza Indonesia Realty Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "PNBN": {
+    "name": "Bank Pan Indonesia Tbk",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "PNBS": {
+    "name": "Bank Panin Dubai Syariah Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PNIN": {
+    "name": "Paninvest Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "PNLF": {
+    "name": "Panin Financial Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "PSAB": {
+    "name": "J Resources Asia Pasifik Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PSDN": {
+    "name": "Prasidha Aneka Niaga Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PSKT": {
+    "name": "Red Planet Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PTBA": {
+    "name": "Bukit Asam (Persero) Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "PTIS": {
+    "name": "Indo Straits Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PTPP": {
+    "name": "PP (Persero) Tbk.",
+    "sector": "Construction",
+    "board": "Utama"
+  },
+  "PTRO": {
+    "name": "Petrosea Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "PTSN": {
+    "name": "Sat Nusapersada Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PTSP": {
+    "name": "Pioneerindo Gourmet Internatio",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PUDP": {
+    "name": "Pudjiadi Prestige Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PWON": {
+    "name": "Pakuwon Jati Tbk.",
+    "sector": "Property",
+    "board": "Utama"
+  },
+  "PYFA": {
+    "name": "Pyridam Farma Tbk",
+    "sector": "Healthcare",
+    "board": "Pengembangan"
+  },
+  "RAJA": {
+    "name": "Rukun Raharja Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "RALS": {
+    "name": "Ramayana Lestari Sentosa Tbk.",
+    "sector": "Retail",
+    "board": "Utama"
+  },
+  "RANC": {
+    "name": "Supra Boga Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "RBMS": {
+    "name": "Ristia Bintang Mahkotasejati T",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "RDTX": {
+    "name": "Roda Vivatex Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "RELI": {
+    "name": "Reliance Sekuritas Indonesia T",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "RICY": {
+    "name": "Ricky Putra Globalindo Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "RIGS": {
+    "name": "Rig Tenders Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "RIMO": {
+    "name": "Rimo International Lestari Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "RODA": {
+    "name": "Pikko Land Development Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ROTI": {
+    "name": "Nippon Indosari Corpindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "RUIS": {
+    "name": "Radiant Utama Interinsco Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SAFE": {
+    "name": "Steady Safe Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SAME": {
+    "name": "Sarana Meditama Metropolitan T",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "SCCO": {
+    "name": "Supreme Cable Manufacturing & ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SCMA": {
+    "name": "Surya Citra Media Tbk.",
+    "sector": "Media",
+    "board": "Utama"
+  },
+  "SCPI": {
+    "name": "Organon Pharma Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SDMU": {
+    "name": "Sidomulyo Selaras Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SDPC": {
+    "name": "Millennium Pharmacon Internati",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SDRA": {
+    "name": "Bank Woori Saudara Indonesia 1",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SGRO": {
+    "name": "Prime Agri Resources Tbk.",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "SHID": {
+    "name": "Hotel Sahid Jaya International",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SIDO": {
+    "name": "Industri Jamu dan Farmasi Sido",
+    "sector": "Healthcare",
+    "board": "Utama"
+  },
+  "SILO": {
+    "name": "Siloam International Hospitals",
+    "sector": "Healthcare",
+    "board": "Utama"
+  },
+  "SIMA": {
+    "name": "Siwani Makmur Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SIMP": {
+    "name": "Salim Ivomas Pratama Tbk.",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "SIPD": {
+    "name": "Sreeya Sewu Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SKBM": {
+    "name": "Sekar Bumi Tbk.",
+    "sector": "Food & Beverage",
+    "board": "Pengembangan"
+  },
+  "SKLT": {
+    "name": "Sekar Laut Tbk.",
+    "sector": "Food & Beverage",
+    "board": "Pengembangan"
+  },
+  "SKYB": {
+    "name": "Northcliff Citranusa Indonesia",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SMAR": {
+    "name": "Sinar Mas Agro Resources and T",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "SMBR": {
+    "name": "Semen Baturaja (Persero) Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "SMCB": {
+    "name": "Solusi Bangun Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SMDM": {
+    "name": "Suryamas Dutamakmur Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SMDR": {
+    "name": "Samudera Indonesia  Tbk.",
+    "sector": "Transportation",
+    "board": "Utama"
+  },
+  "SMGR": {
+    "name": "Semen Indonesia (Persero) Tbk.",
+    "sector": "Construction",
+    "board": "Utama"
+  },
+  "SMMA": {
+    "name": "Sinarmas Multiartha Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "SMMT": {
+    "name": "Golden Eagle Energy Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SMRA": {
+    "name": "Summarecon Agung Tbk.",
+    "sector": "Property",
+    "board": "Utama"
+  },
+  "SMRU": {
+    "name": "SMR Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SMSM": {
+    "name": "Selamat Sempurna Tbk.",
+    "sector": "Automotive",
+    "board": "Utama"
+  },
+  "SOCI": {
+    "name": "Soechi Lines Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SONA": {
+    "name": "Sona Topas Tourism Industry Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SPMA": {
+    "name": "Suparma Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SQMI": {
+    "name": "Wilton Makmur Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SRAJ": {
+    "name": "Sejahteraraya Anugrahjaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SRIL": {
+    "name": "Sri Rejeki Isman Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SRSN": {
+    "name": "Indo Acidatama Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SRTG": {
+    "name": "Saratoga Investama Sedaya Tbk.",
+    "sector": "Energy",
+    "board": "Utama"
+  },
+  "SSIA": {
+    "name": "Surya Semesta Internusa Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "SSMS": {
+    "name": "Sawit Sumbermas Sarana Tbk.",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "SSTM": {
+    "name": "Sunson Textile Manufacture Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "STAR": {
+    "name": "Calculus Global Ventures Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "STTP": {
+    "name": "Siantar Top Tbk.",
+    "sector": "Food & Beverage",
+    "board": "Pengembangan"
+  },
+  "SUGI": {
+    "name": "Sugih Energy Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SULI": {
+    "name": "SLJ Global Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SUPR": {
+    "name": "Solusi Tunas Pratama Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TALF": {
+    "name": "Tunas Alfin Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TARA": {
+    "name": "Agung Semesta Sejahtera Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TAXI": {
+    "name": "Express Transindo Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TBIG": {
+    "name": "Tower Bersama Infrastructure T",
+    "sector": "Telecommunications",
+    "board": "Utama"
+  },
+  "TBLA": {
+    "name": "Tunas Baru Lampung Tbk.",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "TBMS": {
+    "name": "Tembaga Mulia Semanan Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TCID": {
+    "name": "Mandom Indonesia Tbk.",
+    "sector": "Consumer Goods",
+    "board": "Pengembangan"
+  },
+  "TELE": {
+    "name": "Omni Inovasi Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TFCO": {
+    "name": "Tifico Fiber Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TGKA": {
+    "name": "Tigaraksa Satria Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TIFA": {
+    "name": "KDB Tifa Finance Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TINS": {
+    "name": "Timah Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "TIRA": {
+    "name": "Tira Austenite Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TIRT": {
+    "name": "Tirta Mahakam Resources Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TKIM": {
+    "name": "Pabrik Kertas Tjiwi Kimia Tbk.",
+    "sector": "Basic Materials",
+    "board": "Utama"
+  },
+  "TLKM": {
+    "name": "Telkom Indonesia (Persero) Tbk",
+    "sector": "Telecommunications",
+    "board": "Utama"
+  },
+  "TMAS": {
+    "name": "Temas Tbk.",
+    "sector": "Transportation",
+    "board": "Utama"
+  },
+  "TMPO": {
+    "name": "Tempo Intimedia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TOBA": {
+    "name": "TBS Energi Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "TOTL": {
+    "name": "Total Bangun Persada Tbk.",
+    "sector": "Construction",
+    "board": "Utama"
+  },
+  "TOTO": {
+    "name": "Surya Toto Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TOWR": {
+    "name": "Sarana Menara Nusantara Tbk.",
+    "sector": "Telecommunications",
+    "board": "Utama"
+  },
+  "TPIA": {
+    "name": "Chandra Asri Pacific Tbk.",
+    "sector": "Chemicals",
+    "board": "Pengembangan"
+  },
+  "TPMA": {
+    "name": "Trans Power Marine Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "TRAM": {
+    "name": "Trada Alam Minera Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TRIL": {
+    "name": "Triwira Insanlestari Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TRIM": {
+    "name": "Trimegah Sekuritas Indonesia T",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "TRIO": {
+    "name": "Trikomsel Oke Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TRIS": {
+    "name": "Trisula International Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TRST": {
+    "name": "Trias Sentosa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TRUS": {
+    "name": "Trust Finance Indonesia Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TSPC": {
+    "name": "Tempo Scan Pacific Tbk.",
+    "sector": "Healthcare",
+    "board": "Utama"
+  },
+  "ULTJ": {
+    "name": "Ultrajaya Milk Industry & Trad",
+    "sector": "Food & Beverage",
+    "board": "Utama"
+  },
+  "UNIC": {
+    "name": "Unggul Indah Cahaya Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "UNIT": {
+    "name": "Nusantara Inti Corpora Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "UNSP": {
+    "name": "Bakrie Sumatera Plantations Tb",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "UNTR": {
+    "name": "United Tractors Tbk.",
+    "sector": "Heavy Equipment",
+    "board": "Utama"
+  },
+  "UNVR": {
+    "name": "Unilever Indonesia Tbk.",
+    "sector": "Consumer Goods",
+    "board": "Utama"
+  },
+  "VICO": {
+    "name": "Victoria Investama Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "VINS": {
+    "name": "Victoria Insurance Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "VIVA": {
+    "name": "Visi Media Asia Tbk.",
+    "sector": "Media",
+    "board": "Pemantauan Khusus"
+  },
+  "VOKS": {
+    "name": "Voksel Electric Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "VRNA": {
+    "name": "Mizuho Leasing Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WAPO": {
+    "name": "Wahana Pronatural Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WEHA": {
+    "name": "WEHA Transportasi Indonesia Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WICO": {
+    "name": "Wicaksana Overseas Internation",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "WIIM": {
+    "name": "Wismilak Inti Makmur Tbk.",
+    "sector": "Consumer Goods",
+    "board": "Utama"
+  },
+  "WIKA": {
+    "name": "Wijaya Karya (Persero) Tbk.",
+    "sector": "Construction",
+    "board": "Pemantauan Khusus"
+  },
+  "WINS": {
+    "name": "Wintermar Offshore Marine Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "WOMF": {
+    "name": "Wahana Ottomitra Multiartha Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WSKT": {
+    "name": "Waskita Karya (Persero) Tbk.",
+    "sector": "Construction",
+    "board": "Pemantauan Khusus"
+  },
+  "WTON": {
+    "name": "Wijaya Karya Beton Tbk.",
+    "sector": "Construction",
+    "board": "Utama"
+  },
+  "YPAS": {
+    "name": "Yanaprima Hastapersada Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "YULE": {
+    "name": "Yulie Sekuritas Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ZBRA": {
+    "name": "Dosni Roha Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SHIP": {
+    "name": "Sillo Maritime Perdana Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "CASA": {
+    "name": "Capital Financial Indonesia Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DAYA": {
+    "name": "Duta Intidaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DPUM": {
+    "name": "Dua Putra Utama Makmur Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IDPR": {
+    "name": "Indonesia Pondasi Raya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "JGLE": {
+    "name": "Graha Andrasentra Propertindo ",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "KINO": {
+    "name": "Kino Indonesia Tbk.",
+    "sector": "Consumer Goods",
+    "board": "Pengembangan"
+  },
+  "MARI": {
+    "name": "Mahaka Radio Integra Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MKNT": {
+    "name": "Mitra Komunikasi Nusantara Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MTRA": {
+    "name": "Mitra Pemuda Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "OASA": {
+    "name": "Maharaksa Biru Energi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "POWR": {
+    "name": "Cikarang Listrindo Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "INCF": {
+    "name": "Indo Komoditi Korpora Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WSBP": {
+    "name": "Waskita Beton Precast Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "PBSA": {
+    "name": "Paramita Bangun Sarana Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PRDA": {
+    "name": "Prodia Widyahusada Tbk.",
+    "sector": "Healthcare",
+    "board": "Utama"
+  },
+  "BOGA": {
+    "name": "Apollo Global Interactive Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BRIS": {
+    "name": "Bank Syariah Indonesia (Perser",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "PORT": {
+    "name": "Nusantara Pelabuhan Handal Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CARS": {
+    "name": "Industri dan Perdagangan Bintr",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MINA": {
+    "name": "Sanurhasta Mitra Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CLEO": {
+    "name": "Sariguna Primatirta Tbk.",
+    "sector": "Food & Beverage",
+    "board": "Utama"
+  },
+  "TAMU": {
+    "name": "Pelayaran Tamarin Samudra Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "CSIS": {
+    "name": "Cahayasakti Investindo Sukses ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TGRA": {
+    "name": "Terregra Asia Energy Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "FIRE": {
+    "name": "Alfa Energi Investama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TOPS": {
+    "name": "Totalindo Eka Persada Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "KMTR": {
+    "name": "Kirana Megatara Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ARMY": {
+    "name": "Armidian Karyatama Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MAPB": {
+    "name": "MAP Boga Adiperkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WOOD": {
+    "name": "Integra Indocabinet Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "HRTA": {
+    "name": "Hartadinata Abadi Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MABA": {
+    "name": "Marga Abhinaya Abadi Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "HOKI": {
+    "name": "Buyung Poetra Sembada Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MPOW": {
+    "name": "Megapower Makmur Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MARK": {
+    "name": "Mark Dynamics Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "NASA": {
+    "name": "Andalan Perkasa Abadi Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MDKI": {
+    "name": "Emdeki Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BELL": {
+    "name": "Trisula Textile Industries Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KIOS": {
+    "name": "Kioson Komersial Indonesia Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GMFI": {
+    "name": "Garuda Maintenance Facility Ae",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MTWI": {
+    "name": "Malacca Trust Wuwungan Insuran",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ZINC": {
+    "name": "Kapuas Prima Coal Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MCAS": {
+    "name": "M Cash Integrasi Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "PPRE": {
+    "name": "PP Presisi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WEGE": {
+    "name": "Wijaya Karya Bangunan Gedung T",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PSSI": {
+    "name": "IMC Pelita Logistik Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MORA": {
+    "name": "Ekamas Mora Republik Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "DWGL": {
+    "name": "Dwi Guna Laksana Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PBID": {
+    "name": "Panca Budi Idaman Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "JMAS": {
+    "name": "Asuransi Jiwa Syariah Jasa Mit",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CAMP": {
+    "name": "Campina Ice Cream Industry Tbk",
+    "sector": "Food & Beverage",
+    "board": "Pengembangan"
+  },
+  "IPCM": {
+    "name": "Jasa Armada Indonesia Tbk.",
+    "sector": "Transportation",
+    "board": "Utama"
+  },
+  "PCAR": {
+    "name": "Prima Cakrawala Abadi Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "LCKM": {
+    "name": "LCK Global Kedaton Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BOSS": {
+    "name": "Borneo Olah Sarana Sukses Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "HELI": {
+    "name": "Jaya Trishindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "JSKY": {
+    "name": "Sky Energy Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "INPS": {
+    "name": "Indah Prakasa Sentosa Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "GHON": {
+    "name": "Gihon Telekomunikasi Indonesia",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TDPM": {
+    "name": "Tianrong Chemicals Industry Tb",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "DFAM": {
+    "name": "Dafam Property Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NICK": {
+    "name": "Charnic Capital Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BTPS": {
+    "name": "Bank BTPN Syariah Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "SPTO": {
+    "name": "Surya Pertiwi Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "PRIM": {
+    "name": "Royal Prima Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HEAL": {
+    "name": "Medikaloka Hermina Tbk.",
+    "sector": "Healthcare",
+    "board": "Utama"
+  },
+  "TRUK": {
+    "name": "Guna Timur Raya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PZZA": {
+    "name": "Sarimelati Kencana Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TUGU": {
+    "name": "Asuransi Tugu Pratama Indonesi",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MSIN": {
+    "name": "MNC Digital Entertainment Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "SWAT": {
+    "name": "Sriwahana Adityakarta Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TNCA": {
+    "name": "Trimuda Nuansa Citra Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MAPA": {
+    "name": "Map Aktif Adiperkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "TCPI": {
+    "name": "Transcoal Pacific Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IPCC": {
+    "name": "Indonesia Kendaraan Terminal T",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "RISE": {
+    "name": "Jaya Sukses Makmur Sentosa Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BPTR": {
+    "name": "Batavia Prosperindo Trans Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "POLL": {
+    "name": "Pollux Properties Indonesia Tb",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "NFCX": {
+    "name": "NFC Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MGRO": {
+    "name": "Mahkota Group Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NUSA": {
+    "name": "Sinergi Megah Internusa Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "FILM": {
+    "name": "MD Entertainment Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ANDI": {
+    "name": "Andira Agro Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "LAND": {
+    "name": "Trimitra Propertindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MOLI": {
+    "name": "Madusari Murni Indah Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PANI": {
+    "name": "Pantai Indah Kapuk Dua Tbk.",
+    "sector": "Property",
+    "board": "Utama"
+  },
+  "DIGI": {
+    "name": "Arkadia Digital Media Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "CITY": {
+    "name": "Natura City Developments Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SAPX": {
+    "name": "Satria Antaran Prima Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SURE": {
+    "name": "Super Energy Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HKMU": {
+    "name": "HK Metals Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "MPRO": {
+    "name": "Maha Properti Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DUCK": {
+    "name": "Jaya Bersama Indo Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "GOOD": {
+    "name": "Garudafood Putra Putri Jaya Tb",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "SKRN": {
+    "name": "Superkrane Mitra Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "YELO": {
+    "name": "Yelooo Integra Datanet Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CAKK": {
+    "name": "Cahayaputra Asa Keramik Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SATU": {
+    "name": "Kota Satu Properti Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SOSS": {
+    "name": "Shield On Service Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "DEAL": {
+    "name": "Dewata Freightinternational Tb",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "POLA": {
+    "name": "Pool Advista Finance Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DIVA": {
+    "name": "Distribusi Voucher Nusantara T",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LUCK": {
+    "name": "Sentral Mitra Informatika Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "URBN": {
+    "name": "Urban Jakarta Propertindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SOTS": {
+    "name": "Satria Mega Kencana Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ZONE": {
+    "name": "Mega Perintis Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PEHA": {
+    "name": "Phapros Tbk.",
+    "sector": "Healthcare",
+    "board": "Pengembangan"
+  },
+  "FOOD": {
+    "name": "Sentra Food Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BEEF": {
+    "name": "Estika Tata Tiara Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "POLI": {
+    "name": "Pollux Hotels Group Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CLAY": {
+    "name": "Citra Putra Realty Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NATO": {
+    "name": "Olympus Strategic Indonesia Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "JAYA": {
+    "name": "Armada Berjaya Trans Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "COCO": {
+    "name": "Wahana Interfood Nusantara Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MTPS": {
+    "name": "Meta Epsi Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "CPRI": {
+    "name": "Capri Nusa Satu Properti Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "HRME": {
+    "name": "Menteng Heritage Realty Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "POSA": {
+    "name": "Bliss Properti Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "JAST": {
+    "name": "Jasnita Telekomindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "FITT": {
+    "name": "Hotel Fitra International Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BOLA": {
+    "name": "Bali Bintang Sejahtera Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "CCSI": {
+    "name": "Communication Cable Systems In",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SFAN": {
+    "name": "Surya Fajar Capital Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "POLU": {
+    "name": "Golden Flower Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KJEN": {
+    "name": "Krida Jaringan Nusantara Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KAYU": {
+    "name": "Darmi Bersaudara Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ITIC": {
+    "name": "Indonesian Tobacco Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PAMG": {
+    "name": "Bima Sakti Pertiwi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IPTV": {
+    "name": "MNC Vision Networks Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BLUE": {
+    "name": "Berkah Prima Perkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ENVY": {
+    "name": "Envy Technologies Indonesia Tb",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "EAST": {
+    "name": "Eastparc Hotel Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LIFE": {
+    "name": "MSIG Life Insurance Indonesia ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "FUJI": {
+    "name": "Fuji Finance Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KOTA": {
+    "name": "DMS Propertindo Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "INOV": {
+    "name": "Inocycle Technology Group Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ARKA": {
+    "name": "Arkha Jayanti Persada Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SMKL": {
+    "name": "Satyamitra Kemas Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HDIT": {
+    "name": "Hensel Davest Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KEEN": {
+    "name": "Kencana Energi Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BAPI": {
+    "name": "Bhakti Agung Propertindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TFAS": {
+    "name": "Telefast Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GGRP": {
+    "name": "Gunung Raja Paksi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "OPMS": {
+    "name": "Optima Prima Metal Sinergi Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NZIA": {
+    "name": "Nusantara Almazia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SLIS": {
+    "name": "Gaya Abadi Sempurna Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PURE": {
+    "name": "Trinitan Metals and Minerals T",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "IRRA": {
+    "name": "Itama Ranoraya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DMMX": {
+    "name": "Digital Mediatama Maxima Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SINI": {
+    "name": "Singaraja Putra Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "WOWS": {
+    "name": "Ginting Jaya Energi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ESIP": {
+    "name": "Sinergi Inti Plastindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TEBE": {
+    "name": "Dana Brata Luhur Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "KEJU": {
+    "name": "Mulia Boga Raya Tbk.",
+    "sector": "Food & Beverage",
+    "board": "Utama"
+  },
+  "PSGO": {
+    "name": "Palma Serasih Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "AGAR": {
+    "name": "Asia Sejahtera Mina Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IFSH": {
+    "name": "Ifishdeco Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "REAL": {
+    "name": "Repower Asia Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IFII": {
+    "name": "Indonesia Fibreboard Industry ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PMJS": {
+    "name": "Putra Mandiri Jembar Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "UCID": {
+    "name": "Uni-Charm Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "GLVA": {
+    "name": "Galva Technologies Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PGJO": {
+    "name": "Bahtera Bumi Raya Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "AMAR": {
+    "name": "Bank Amar Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CSRA": {
+    "name": "Cisadane Sawit Raya Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "INDO": {
+    "name": "Royalindo Investa Wijaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AMOR": {
+    "name": "Ashmore Asset Management Indon",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TRIN": {
+    "name": "Perintis Triniti Properti Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DMND": {
+    "name": "Diamond Food Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PURA": {
+    "name": "Putra Rajawali Kencana Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "PTPW": {
+    "name": "Pratama Widya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TAMA": {
+    "name": "Lancartama Sejati Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "IKAN": {
+    "name": "Era Mandiri Cemerlang Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SAMF": {
+    "name": "Saraswanti Anugerah Makmur Tbk",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "SBAT": {
+    "name": "Sejahtera Bintang Abadi Textil",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "KBAG": {
+    "name": "Karya Bersama Anugerah Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "CBMF": {
+    "name": "Cahaya Bintang Medan Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "RONY": {
+    "name": "Aracord Nusantara Group Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CSMI": {
+    "name": "Cipta Selera Murni Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BBSS": {
+    "name": "Bumi Benowo Sukses Sejahtera T",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BHAT": {
+    "name": "Bhakti Multi Artha Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CASH": {
+    "name": "Cashlez Worldwide Indonesia Tb",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "TECH": {
+    "name": "Indosterling Technomedia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "EPAC": {
+    "name": "Megalestari Epack Sentosaraya ",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "UANG": {
+    "name": "Pakuan Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PGUN": {
+    "name": "Pradiksi Gunatama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SOFA": {
+    "name": "Solusi Environment Asia Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "PPGL": {
+    "name": "Prima Globalindo Logistik Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "TOYS": {
+    "name": "Sunindo Adipersada Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SGER": {
+    "name": "Sumber Global Energy Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "TRJA": {
+    "name": "Transkon Jaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PNGO": {
+    "name": "Pinago Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "SCNP": {
+    "name": "Selaras Citra Nusantara Perkas",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BBSI": {
+    "name": "Krom Bank Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "KMDS": {
+    "name": "Kurniamitra Duta Sentosa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PURI": {
+    "name": "Puri Global Sukses Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SOHO": {
+    "name": "Soho Global Health Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HOMI": {
+    "name": "Grand House Mulia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ROCK": {
+    "name": "Rockfields Properti Indonesia ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ENZO": {
+    "name": "Morenzo Abadi Perkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PLAN": {
+    "name": "Planet Properindo Jaya Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "PTDU": {
+    "name": "Djasa Ubersakti Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ATAP": {
+    "name": "Trimitra Prawara Goldland Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "VICI": {
+    "name": "Victoria Care Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "PMMP": {
+    "name": "Panca Mitra Multiperdana Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BANK": {
+    "name": "Bank Aladin Syariah Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WMUU": {
+    "name": "Widodo Makmur Unggas Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "EDGE": {
+    "name": "Indointernet Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "UNIQ": {
+    "name": "Ulima Nitra Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BEBS": {
+    "name": "Berkah Beton Sadaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "SNLK": {
+    "name": "Sunter Lakeside Hotel Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ZYRX": {
+    "name": "Zyrexindo Mandiri Buana Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LFLO": {
+    "name": "Imago Mulia Persada Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "FIMP": {
+    "name": "Fimperkasa Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TAPG": {
+    "name": "Triputra Agro Persada Tbk.",
+    "sector": "Agriculture",
+    "board": "Utama"
+  },
+  "NPGF": {
+    "name": "Nusa Palapa Gemilang Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LUCY": {
+    "name": "Lima Dua Lima Tiga Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "ADCP": {
+    "name": "Adhi Commuter Properti Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HOPE": {
+    "name": "Harapan Duta Pertiwi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MGLV": {
+    "name": "Panca Anugrah Wisesa Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "TRUE": {
+    "name": "Triniti Dinamik Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LABA": {
+    "name": "Green Power Group Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ARCI": {
+    "name": "Archi Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "IPAC": {
+    "name": "Era Graharealty Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "MASB": {
+    "name": "Bank Multiarta Sentosa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BMHS": {
+    "name": "Bundamedik Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "FLMC": {
+    "name": "Falmaco Nonwoven Industri Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "NICL": {
+    "name": "PAM Mineral Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "UVCR": {
+    "name": "Trimegah Karya Pratama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BUKA": {
+    "name": "Bukalapak.com Tbk.",
+    "sector": "Technology",
+    "board": "Ekonomi Baru"
+  },
+  "HAIS": {
+    "name": "Hasnur Internasional Shipping ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "OILS": {
+    "name": "Indo Oil Perkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GPSO": {
+    "name": "Geoprima Solusi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MCOL": {
+    "name": "Prima Andalan Mandiri Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "RSGK": {
+    "name": "Kedoya Adyaraya Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "RUNS": {
+    "name": "Global Sukses Solusi Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "SBMA": {
+    "name": "Surya Biru Murni Acetylene Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CMNT": {
+    "name": "Cemindo Gemilang Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GTSI": {
+    "name": "GTS Internasional Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "IDEA": {
+    "name": "Idea Indonesia Akademi Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "KUAS": {
+    "name": "Ace Oldfields Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BOBA": {
+    "name": "Formosa Ingredient Factory Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MTEL": {
+    "name": "Dayamitra Telekomunikasi Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "DEPO": {
+    "name": "Caturkarda Depo Bangunan Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BINO": {
+    "name": "Perma Plasindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CMRY": {
+    "name": "Cisarua Mountain Dairy Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "WGSH": {
+    "name": "Wira Global Solusi Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "TAYS": {
+    "name": "Jaya Swarasa Agung Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WMPP": {
+    "name": "Widodo Makmur Perkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "RMKE": {
+    "name": "RMK Energy Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "OBMD": {
+    "name": "OBM Drilchem Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AVIA": {
+    "name": "Avia Avian Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "IPPE": {
+    "name": "Indo Pureco Pratama Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "NASI": {
+    "name": "Wahana Inti Makmur Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BSML": {
+    "name": "Bintang Samudera Mandiri Lines",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DRMA": {
+    "name": "Dharma Polimetal Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ADMR": {
+    "name": "Alamtri Minerals Indonesia Tbk",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "SEMA": {
+    "name": "Semacom Integrated Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ASLC": {
+    "name": "Autopedia Sukses Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NETV": {
+    "name": "MDTV Media Technologies Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BAUT": {
+    "name": "Mitra Angkasa Sejahtera Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ENAK": {
+    "name": "Champ Resto Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NTBK": {
+    "name": "Nusatama Berkah Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SMKM": {
+    "name": "Sumber Mas Konstruksi Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "STAA": {
+    "name": "Sumber Tani Agung Resources Tb",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "NANO": {
+    "name": "Nanotech Indonesia Global Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "BIKE": {
+    "name": "Sepeda Bersama Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WIRG": {
+    "name": "WIR ASIA Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SICO": {
+    "name": "Sigma Energy Compressindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GOTO": {
+    "name": "GoTo Gojek Tokopedia Tbk.",
+    "sector": "Technology",
+    "board": "Ekonomi Baru"
+  },
+  "TLDN": {
+    "name": "Teladan Prima Agro Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MTMH": {
+    "name": "Murni Sadar Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "WINR": {
+    "name": "Winner Nusantara Jaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "IBOS": {
+    "name": "Indo Boga Sukses Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "OLIV": {
+    "name": "Oscar Mitra Sukses Sejahtera T",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "ASHA": {
+    "name": "Cilacap Samudera Fishing Indus",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SWID": {
+    "name": "Saraswanti Indoland Developmen",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TRGU": {
+    "name": "Cerestar Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ARKO": {
+    "name": "Arkora Hydro Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CHEM": {
+    "name": "Chemstar Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DEWI": {
+    "name": "Dewi Shri Farmindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AXIO": {
+    "name": "Tera Data Indonusa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KRYA": {
+    "name": "Bangun Karya Perkasa Jaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HATM": {
+    "name": "Habco Trans Maritima Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "RCCC": {
+    "name": "Utama Radar Cahaya Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "GULA": {
+    "name": "Aman Agrindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "JARR": {
+    "name": "Jhonlin Agro Raya Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "AMMS": {
+    "name": "Agung Menjangan Mas Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "RAFI": {
+    "name": "Sari Kreasi Boga Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "KKES": {
+    "name": "Kusuma Kemindo Sentosa Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "ELPI": {
+    "name": "Pelayaran Nasional Ekalya Purn",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "EURO": {
+    "name": "Estee Gold Feet Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "KLIN": {
+    "name": "Klinko Karya Imaji Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "TOOL": {
+    "name": "Rohartindo Nusantara Luas Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BUAH": {
+    "name": "Segar Kumala Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CRAB": {
+    "name": "Toba Surimi Industries Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MEDS": {
+    "name": "Hetzer Medical Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "COAL": {
+    "name": "Black Diamond Resources Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PRAY": {
+    "name": "Famon Awal Bros Sedaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CBUT": {
+    "name": "Citra Borneo Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BELI": {
+    "name": "Global Digital Niaga Tbk.",
+    "sector": "Unknown",
+    "board": "Ekonomi Baru"
+  },
+  "MKTR": {
+    "name": "Menthobi Karyatama Raya Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "OMED": {
+    "name": "Jayamas Medica Industri Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BSBK": {
+    "name": "Wulandari Bangun Laksana Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PDPP": {
+    "name": "Primadaya Plastisindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KDTN": {
+    "name": "Puri Sentul Permai Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ZATA": {
+    "name": "Bersama Zatta Jaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NINE": {
+    "name": "Techno9 Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "MMIX": {
+    "name": "Multi Medika Internasional Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PADA": {
+    "name": "Personel Alih Daya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ISAP": {
+    "name": "Isra Presisi Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "VTNY": {
+    "name": "Venteny Fortuna International ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SOUL": {
+    "name": "Mitra Tirta Buwana Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "ELIT": {
+    "name": "Data Sinergitama Jaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BEER": {
+    "name": "Jobubu Jarum Minahasa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CBPE": {
+    "name": "Citra Buana Prasida Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SUNI": {
+    "name": "Sunindo Pratama Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "CBRE": {
+    "name": "Cakra Buana Resources Energi T",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WINE": {
+    "name": "Hatten Bali Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BMBL": {
+    "name": "Lavender Bina Cendikia Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "PEVE": {
+    "name": "Penta Valent Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LAJU": {
+    "name": "Jasa Berdikari Logistics Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "FWCT": {
+    "name": "Wijaya Cahaya Timber Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NAYZ": {
+    "name": "Hassana Boga Sejahtera Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "IRSX": {
+    "name": "Folago Global Nusantara Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PACK": {
+    "name": "Abadi Nusantara Hijau Investam",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "VAST": {
+    "name": "Vastland Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CHIP": {
+    "name": "Pelita Teknologi Global Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "HALO": {
+    "name": "Haloni Jane Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KING": {
+    "name": "Hoffmen Cleanindo Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "PGEO": {
+    "name": "Pertamina Geothermal Energy Tb",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "FUTR": {
+    "name": "Futura Energi Global Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HILL": {
+    "name": "Hillcon Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "BDKR": {
+    "name": "Berdikari Pondasi Perkasa Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "PTMP": {
+    "name": "Mitra Pack Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SAGE": {
+    "name": "Saptausaha Gemilangindah Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "TRON": {
+    "name": "Teknologi Karya Digital Nusa T",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CUAN": {
+    "name": "Petrindo Jaya Kreasi Tbk.",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "NSSS": {
+    "name": "Nusantara Sawit Sejahtera Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GTRA": {
+    "name": "Grahaprima Suksesmandiri Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HAJJ": {
+    "name": "Arsy Buana Travelindo Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "JATI": {
+    "name": "Informasi Teknologi Indonesia ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TYRE": {
+    "name": "King Tire Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MPXL": {
+    "name": "MPX Logistics International Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SMIL": {
+    "name": "Sarana Mitra Luas Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "KLAS": {
+    "name": "Pelayaran Kurnia Lautan Semest",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MAXI": {
+    "name": "Maxindo Karya Anugerah Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "VKTR": {
+    "name": "VKTR Teknologi Mobilitas Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "RELF": {
+    "name": "Graha Mitra Asia Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "AMMN": {
+    "name": "Amman Mineral Internasional Tb",
+    "sector": "Mining",
+    "board": "Utama"
+  },
+  "CRSN": {
+    "name": "Carsurin Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GRPM": {
+    "name": "Graha Prima Mentari Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "WIDI": {
+    "name": "Widiant Jaya Krenindo Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "TGUK": {
+    "name": "Platinum Wahab Nusantara Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "INET": {
+    "name": "Sinergi Inti Andalan Prima Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MAHA": {
+    "name": "Mandiri Herindo Adiperkasa Tbk",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "RMKO": {
+    "name": "Royaltama Mulia Kontraktorindo",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CNMA": {
+    "name": "Nusantara Sejahtera Raya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "FOLK": {
+    "name": "Multi Garam Utama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HBAT": {
+    "name": "Minahasa Membangun Hebat Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "GRIA": {
+    "name": "Ingria Pratama Capitalindo Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PPRI": {
+    "name": "Paperocks Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ERAL": {
+    "name": "Sinar Eka Selaras Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "CYBR": {
+    "name": "ITSEC Asia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MUTU": {
+    "name": "Mutuagung Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LMAX": {
+    "name": "Lupromax Pelumas Indonesia Tbk",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "HUMI": {
+    "name": "Humpuss Maritim Internasional ",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MSIE": {
+    "name": "Multisarana Intan Eduka Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "RSCH": {
+    "name": "Charlie Hospital Semarang Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BABY": {
+    "name": "Multitrend Indo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AEGS": {
+    "name": "Anugerah Spareparts Sejahtera ",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "IOTF": {
+    "name": "Sumber Sinergi Makmur Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KOCI": {
+    "name": "Kokoh Exa Nusantara Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PTPS": {
+    "name": "Pulau Subur Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BREN": {
+    "name": "Barito Renewables Energy Tbk.",
+    "sector": "Energy",
+    "board": "Utama"
+  },
+  "STRK": {
+    "name": "Lovina Beach Brewery Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KOKA": {
+    "name": "Koka Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LOPI": {
+    "name": "Logisticsplus International Tb",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "UDNG": {
+    "name": "Agro Bahari Nusantara Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "RGAS": {
+    "name": "Kian Santang Muliatama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MSTI": {
+    "name": "Mastersystem Infotama Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "IKPM": {
+    "name": "Ikapharmindo Putramas Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AYAM": {
+    "name": "Janu Putra Sejahtera Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SURI": {
+    "name": "Maja Agung Latexindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ASLI": {
+    "name": "Asri Karya Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GRPH": {
+    "name": "Griptha Putra Persada Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SMGA": {
+    "name": "Sumber Mineral Global Abadi Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "UNTD": {
+    "name": "Terang Dunia Internusa Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "TOSK": {
+    "name": "Topindo Solusi Komunika Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MPIX": {
+    "name": "Mitra Pedagang Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ALII": {
+    "name": "Ancara Logistics Indonesia Tbk",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MKAP": {
+    "name": "Multikarya Asia Pasifik Raya T",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MEJA": {
+    "name": "Harta Djaya Karya Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "LIVE": {
+    "name": "Homeco Victoria Makmur Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HYGN": {
+    "name": "Ecocare Indo Pasifik Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BAIK": {
+    "name": "Bersama Mencapai Puncak Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "VISI": {
+    "name": "Satu Visi Putra Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AREA": {
+    "name": "Dunia Virtual Online Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MHKI": {
+    "name": "Multi Hanna Kreasindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ATLA": {
+    "name": "Atlantis Subsea Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DATA": {
+    "name": "Remala Abadi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SOLA": {
+    "name": "Xolare RCR Energy Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BATR": {
+    "name": "Benteng Api Technic Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SPRE": {
+    "name": "Soraya Berjaya Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "PART": {
+    "name": "Cipta Perdana Lancar Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GOLF": {
+    "name": "Intra Golflink Resorts Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ISEA": {
+    "name": "Indo American Seafoods Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BLES": {
+    "name": "Superior Prima Sukses Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "GUNA": {
+    "name": "Gunanusa Eramandiri Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "LABS": {
+    "name": "UBC Medical Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DOSS": {
+    "name": "Global Sukses Digital Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NEST": {
+    "name": "Esta Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PTMR": {
+    "name": "Master Print Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "VERN": {
+    "name": "Verona Indah Pictures Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DAAZ": {
+    "name": "Daaz Bara Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "BOAT": {
+    "name": "Newport Marine Services Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NAIK": {
+    "name": "Adiwarna Anugerah Abadi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AADI": {
+    "name": "Adaro Andalan Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MDIY": {
+    "name": "Daya Intiguna Yasa Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "KSIX": {
+    "name": "Kentanix Supra International T",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "RATU": {
+    "name": "Raharja Energi Cepu Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "YOII": {
+    "name": "Asuransi Digital Bersama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "HGII": {
+    "name": "Hero Global Investment Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BRRC": {
+    "name": "Raja Roti Cemerlang Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DGWG": {
+    "name": "Delta Giri Wacana Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "CBDK": {
+    "name": "Bangun Kosambi Sukses Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "OBAT": {
+    "name": "Brigit Biofarmaka Teknologi Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MINE": {
+    "name": "Sinar Terang Mandiri Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "ASPR": {
+    "name": "Asia Pramulia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PSAT": {
+    "name": "Pancaran Samudera Transport Tb",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "COIN": {
+    "name": "Indokripto Koin Semesta Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CDIA": {
+    "name": "Chandra Daya Investasi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BLOG": {
+    "name": "Trimitra Trans Persada Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MERI": {
+    "name": "Merry Riana Edukasi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CHEK": {
+    "name": "Diastika Biotekindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PMUI": {
+    "name": "Prima Multi Usaha Indonesia Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "EMAS": {
+    "name": "Merdeka Gold Resources Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PJHB": {
+    "name": "Pelayaran Jaya Hidup Baru Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "RLCO": {
+    "name": "Abadi Lestari Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SUPA": {
+    "name": "Super Bank Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "WBSA": {
+    "name": "BSA Logistics Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KAQI": {
+    "name": "Jantra Grupo Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "YUPI": {
+    "name": "Yupi Indo Jelly Gum Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "FORE": {
+    "name": "Fore Kopi Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MDLA": {
+    "name": "Medela Potentia Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "DKHH": {
+    "name": "Cipta Sarana Medika Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AYLS": {
+    "name": "Agro Yasa Lestari Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DADA": {
+    "name": "Diamond Citra Propertindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ASPI": {
+    "name": "Andalan Sakti Primaindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ESTA": {
+    "name": "Esta Multi Usaha Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "BESS": {
+    "name": "Batulicin Nusantara Maritim Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AMAN": {
+    "name": "Makmur Berkah Amanda Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CARE": {
+    "name": "Metro Healthcare Indonesia Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PIPA": {
+    "name": "Multi Makmur Lemindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NCKL": {
+    "name": "Trimegah Bangun Persada Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "MENN": {
+    "name": "Menn Teknologi Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "AWAN": {
+    "name": "Era Digital Media Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MBMA": {
+    "name": "Merdeka Battery Materials Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "RAAM": {
+    "name": "Tripar Multivision Plus Tbk.",
+    "sector": "Unknown",
+    "board": "Utama"
+  },
+  "DOOH": {
+    "name": "Era Media Sejahtera Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "CGAS": {
+    "name": "Citra Nusantara Gemilang Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "NICE": {
+    "name": "Adhi Kartiko Pratama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MSJA": {
+    "name": "Multi Spunindo Jaya Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "SMLE": {
+    "name": "Sinergi Multi Lestarindo Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ACRO": {
+    "name": "Samcro Hyosung Adilestari Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "MANG": {
+    "name": "Manggung Polahraya Tbk.",
+    "sector": "Unknown",
+    "board": "Akselerasi"
+  },
+  "WIFI": {
+    "name": "Solusi Sinergi Digital Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "FAPA": {
+    "name": "FAP Agri Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DCII": {
+    "name": "DCI Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "KETR": {
+    "name": "Ketrosden Triasmitra Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "DGNS": {
+    "name": "Diagnos Laboratorium Utama Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "UFOE": {
+    "name": "Damai Sejahtera Abadi Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ADMF": {
+    "name": "Adira Dinamika Multi Finance T",
+    "sector": "Finance",
+    "board": "Pengembangan"
+  },
+  "ADMG": {
+    "name": "Polychem Indonesia Tbk",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "ADRO": {
+    "name": "Alamtri Resources Indonesia Tb",
+    "sector": "Energy",
+    "board": "Utama"
+  },
+  "AGII": {
+    "name": "Samator Indo Gas Tbk.",
+    "sector": "Chemicals",
+    "board": "Pengembangan"
+  },
+  "AGRO": {
+    "name": "Bank Raya Indonesia Tbk.",
+    "sector": "Finance",
+    "board": "Utama"
+  },
+  "AGRS": {
+    "name": "Bank IBK Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AHAP": {
+    "name": "Asuransi Harta Aman Pratama Tb",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "AIMS": {
+    "name": "Artha Mahiya Investama Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "PNSE": {
+    "name": "Pudjiadi & Sons Tbk.",
+    "sector": "Unknown",
+    "board": "Pengembangan"
+  },
+  "POLY": {
+    "name": "Asia Pacific Fibers Tbk",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "POOL": {
+    "name": "Pool Advista Indonesia Tbk.",
+    "sector": "Unknown",
+    "board": "Pemantauan Khusus"
+  },
+  "PPRO": {
+    "name": "PP Properti Tbk.",
+    "sector": "Property",
+    "board": "Pemantauan Khusus"
+  }
+}

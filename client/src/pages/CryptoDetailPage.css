@@ -1,0 +1,614 @@
+/* ─── Crypto Detail Page ─── */
+.cdp-page {
+  animation: fade-in 0.3s ease-out;
+  padding-bottom: 2rem;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.cdp-back-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.cdp-back-btn:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ── Header ── */
+.cdp-header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.cdp-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+}
+
+.cdp-title h1 {
+  margin: 0 0 0.2rem 0;
+  font-size: 2rem;
+}
+
+.cdp-title span {
+  font-size: 1rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-left: 0.5rem;
+  font-weight: normal;
+  font-family: var(--font-mono);
+}
+
+.cdp-price {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.cdp-sentiment {
+  margin-left: auto;
+  border: 1px solid;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* ── Layout ── */
+.cdp-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.cdp-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.cdp-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: sticky;
+  top: 1.5rem;
+}
+
+/* ── Main Area ── */
+.cdp-chart-container {
+  background: rgba(0,0,0,0.2);
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.cdp-desc-card p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.cdp-desc-card a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+.cdp-desc-card a:hover {
+  text-decoration: underline;
+}
+
+.cdp-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.cdp-link-btn {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border);
+  color: var(--text-primary) !important;
+  text-decoration: none !important;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.cdp-link-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ── Sidebar ── */
+.cdp-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.cdp-fng-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.cdp-fng-val {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.cdp-fng-lbl {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* ── Chart ── */
+.cdp-chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.cdp-timeframes {
+  display: flex;
+  gap: 0.5rem;
+  background: rgba(0,0,0,0.2);
+  padding: 0.25rem;
+  border-radius: var(--radius-md);
+}
+
+.cdp-tf-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.3rem 0.6rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.cdp-tf-btn:hover { color: var(--text-primary); }
+.cdp-tf-btn.active {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+}
+
+.cdp-chart-wrapper {
+  width: 100%;
+  height: 300px;
+}
+.cdp-chart-loading {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+.cdp-tooltip {
+  background: var(--bg-dark);
+  border: 1px solid var(--border);
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+.cdp-tt-date {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin: 0 0 0.25rem 0;
+}
+.cdp-tt-price {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+/* ── Market Info Grid ── */
+.cdp-market-info-grid {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 2rem;
+  column-gap: 1rem;
+  justify-content: space-between;
+}
+
+.mi-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  flex: 1 1 calc(100% / 6 - 1rem); /* 6 columns */
+  min-width: 130px;
+}
+
+.mi-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.mi-value {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.mi-value.positive { color: var(--green); }
+.mi-value.negative { color: var(--red); }
+
+/* ── Whale Card ── */
+.cdp-whale-header {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+}
+
+.cdp-whale-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cdp-whale-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-card);
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+  transition: transform 0.2s, border-color 0.2s;
+  text-decoration: none;
+}
+.cdp-whale-row:hover {
+  transform: translateY(-2px);
+  border-color: rgba(249, 115, 22, 0.4);
+}
+
+.cdp-whale-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+  text-align: center;
+  margin-top: 0.5rem;
+}
+.cdp-whale-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.cdp-wr-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cdp-wr-hash {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.cdp-wr-hash-label {
+  color: var(--text-muted);
+  margin-right: 0.3rem;
+}
+
+.cdp-wr-hash-val {
+  color: #f97316; /* Orange color */
+}
+
+.cdp-wr-time {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.cdp-wr-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+}
+
+.cdp-wr-amt {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.cdp-wr-usd {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.cdp-muted {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .cdp-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .cdp-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .cdp-sentiment {
+    margin-left: 0;
+  }
+}
+
+/* ─── OI History Chart ─── */
+.cdp-analytics-card { padding: 1.5rem; }
+
+.cdp-analytics-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.cdp-analytics-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.5;
+  max-width: 500px;
+}
+
+.cdp-analytics-badge {
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-md);
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-family: var(--font-mono);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.cdp-analytics-badge.positive { background: rgba(16, 185, 129, 0.15); color: var(--green); }
+.cdp-analytics-badge.negative { background: rgba(239, 68, 68, 0.15);  color: var(--red); }
+
+.cdp-oi-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 80px;
+  margin-bottom: 0.5rem;
+}
+
+.cdp-oi-bar-wrap {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+  cursor: help;
+}
+
+.cdp-oi-bar {
+  width: 100%;
+  border-radius: 2px 2px 0 0;
+  transition: opacity 0.2s;
+  min-height: 4px;
+}
+
+.cdp-oi-bar-wrap:hover .cdp-oi-bar { opacity: 1 !important; }
+
+.cdp-oi-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+
+/* ─── Funding Rate History ─── */
+.cdp-funding-chart {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 80px;
+  margin-bottom: 0.5rem;
+}
+
+.cdp-fund-bar-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  cursor: help;
+  gap: 2px;
+}
+
+.cdp-fund-bar-pos,
+.cdp-fund-bar-neg {
+  width: 100%;
+  border-radius: 2px;
+  min-height: 2px;
+  transition: opacity 0.2s;
+}
+
+.cdp-fund-bar-pos { align-self: flex-end; border-radius: 2px 2px 0 0; }
+.cdp-fund-bar-neg { align-self: flex-start; border-radius: 0 0 2px 2px; }
+
+/* ─── Whale Pressure Meter ─── */
+.cdp-pressure-card { padding: 1.25rem 1.5rem; }
+
+.cdp-pressure-label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.cdp-pressure-bar {
+  display: flex;
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--border);
+}
+
+.cdp-pressure-buy  { background: var(--green); transition: width 0.5s ease; }
+.cdp-pressure-sell { background: var(--red);   transition: width 0.5s ease; }
+
+.cdp-pressure-stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+  font-size: 0.72rem;
+  font-family: var(--font-mono);
+}
+
+/* ─── Long/Short Ratio ─── */
+.cdp-ls-card { padding: 1.25rem 1.5rem; }
+
+.cdp-ls-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.cdp-ls-block { text-align: center; }
+
+.cdp-ls-val {
+  font-size: 1.6rem;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  line-height: 1;
+}
+
+.cdp-ls-lbl {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 0.25rem;
+}
+
+.cdp-ls-warn {
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin: 0.5rem 0 0;
+  padding: 0.4rem 0.6rem;
+  background: rgba(255,255,255,0.04);
+  border-radius: var(--radius-md);
+}
+
+.cdp-ls-sub {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+}
+
+/* ─── Order Book Depth ─── */
+.cdp-depth-card { padding: 1.25rem 1.5rem; }
+
+.cdp-depth-bar {
+  display: flex;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--border);
+  margin-bottom: 0.5rem;
+}
+
+.cdp-depth-bids { background: var(--green); transition: width 0.5s ease; }
+.cdp-depth-asks { background: var(--red);   transition: width 0.5s ease; }
+
+.cdp-depth-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+  margin-bottom: 1rem;
+}
+
+.cdp-depth-table {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.cdp-depth-col { display: flex; flex-direction: column; gap: 3px; }
+
+.cdp-depth-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 2px 4px;
+  border-radius: 3px;
+  transition: background 0.15s;
+}
+
+.cdp-depth-row:hover { background: rgba(255,255,255,0.05); }
+
+.cdp-depth-qty {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}

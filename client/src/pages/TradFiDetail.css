@@ -1,0 +1,212 @@
+/* ─── TradFi Detail Shared Styles ─── */
+.tfd-page {
+  animation: fade-in 0.3s ease-out;
+  padding-bottom: 3rem;
+}
+
+.tfd-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.tfd-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.tfd-title h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.tfd-title span {
+  font-size: 1rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.tfd-price-block {
+  text-align: right;
+}
+
+.tfd-price {
+  font-size: 2.2rem;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  margin: 0;
+  line-height: 1;
+}
+
+.tfd-change {
+  font-size: 0.9rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  margin-top: 0.25rem;
+}
+
+.tfd-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 1024px) {
+  .tfd-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tfd-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0; /* Prevent overflow on small screens */
+}
+
+.tfd-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  position: sticky;
+  top: 1.5rem;
+}
+
+/* ─── Analytics Panels ─── */
+.tfd-analytics-card {
+  padding: 1.5rem;
+}
+
+.tfd-analytics-header {
+  margin-bottom: 1rem;
+}
+
+.tfd-analytics-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tfd-analytics-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* ─── RSI Gauge ─── */
+.rsi-track {
+  height: 8px;
+  background: var(--bg-hover);
+  border-radius: 4px;
+  position: relative;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.rsi-zones {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  border-radius: 4px;
+  background: linear-gradient(to right, 
+    rgba(16, 185, 129, 0.2) 0%, 
+    rgba(16, 185, 129, 0.2) 30%, 
+    transparent 30%, 
+    transparent 70%, 
+    rgba(239, 68, 68, 0.2) 70%, 
+    rgba(239, 68, 68, 0.2) 100%);
+}
+
+.rsi-marker {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 4px;
+  background: var(--text-primary);
+  border-radius: 2px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.5);
+  transition: left 0.3s ease;
+}
+
+.rsi-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+}
+
+.rsi-value {
+  font-size: 2rem;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  line-height: 1;
+  margin-top: 0.5rem;
+}
+
+/* ─── Trend Gauge ─── */
+.trend-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.trend-block {
+  background: rgba(255,255,255,0.03);
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.trend-lbl {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.trend-val {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* ─── Volatility (ATR) ─── */
+.atr-val {
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  color: var(--yellow);
+  margin: 0.5rem 0;
+}
+
+/* ─── Volume Pressure ─── */
+.vol-bar {
+  display: flex;
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--border);
+  margin: 1rem 0 0.5rem;
+}
+
+.vol-buy { background: var(--green); transition: width 0.5s ease; }
+.vol-sell { background: var(--red); transition: width 0.5s ease; }
+
+.vol-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+}

@@ -1,0 +1,137 @@
+/* ─── IHSG Card ─── */
+.ihsg-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.4rem 1.8rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-card);
+  gap: 2rem;
+  flex-wrap: wrap;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.ihsg-card::after {
+  content: 'IHSG';
+  position: absolute;
+  right: -10px;
+  bottom: -20px;
+  font-size: 5rem;
+  font-weight: 900;
+  font-family: var(--font-mono);
+  color: rgba(255,255,255,0.03);
+  pointer-events: none;
+  user-select: none;
+}
+
+.ihsg-up   { border-left: 3px solid var(--green); }
+.ihsg-down { border-left: 3px solid var(--red); }
+
+.ihsg-left { display: flex; flex-direction: column; gap: 0.35rem; }
+
+.ihsg-index-name {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--text-muted);
+}
+
+.ihsg-value {
+  font-family: var(--font-mono);
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1;
+}
+
+.ihsg-change {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.ihsg-right {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.ihsg-middle-chart {
+  flex: 1;
+  height: 80px;
+  min-width: 200px;
+  max-width: 400px;
+  margin: 0 1rem;
+}
+
+.ihsg-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-items: flex-end;
+}
+
+.ihsg-stat-label {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--text-muted);
+}
+
+.ihsg-stat-val {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* ─── Sector Heatmap ─── */
+.sector-heatmap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.sector-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-md);
+  border: 1px solid;
+  font-size: 0.75rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  cursor: default;
+}
+
+.sector-chip:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.sc-name {
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.sc-val {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.72rem;
+}
+
+/* ─── Stocks Table ─── */
+.stocks-table { min-width: 900px; }
+
+@media (max-width: 768px) {
+  .ihsg-right  { gap: 1rem; }
+  .ihsg-value  { font-size: 1.6rem; }
+  .stocks-table { min-width: 700px; }
+}
